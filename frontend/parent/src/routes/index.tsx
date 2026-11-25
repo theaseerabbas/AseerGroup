@@ -97,7 +97,7 @@ function Home() {
           </p>
           <h1 className="display mx-auto mt-6 max-w-5xl text-[clamp(3rem,8.5vw,8.25rem)] text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.42)]">
             <Words text="One Vision," />
-            <span className="serif-i block text-emerald-300 drop-shadow-[0_4px_24px_rgba(0,0,0,0.45)]">
+            <span className="serif-i block text-[#f3a3a6] drop-shadow-[0_4px_24px_rgba(0,0,0,0.45)]">
               <Words text="Endless Possibilities." delay={220} />
             </span>
           </h1>

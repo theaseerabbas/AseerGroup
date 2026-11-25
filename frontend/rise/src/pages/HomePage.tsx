@@ -197,7 +197,7 @@ export function HomePage() {
       <section className="relative mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute left-1/2 top-14 -z-10 h-64 w-3/4 -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse,oklch(0.44_0.165_292/10%)_0%,oklch(0.75_0.125_78/10%)_50%,transparent_75%)] blur-3xl"
+          className="pointer-events-none absolute left-1/2 top-14 -z-10 h-64 w-3/4 -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse,oklch(0.37_0.145_18/10%)_0%,oklch(0.16_0.006_18/6%)_50%,transparent_75%)] blur-3xl"
         />
 
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
@@ -337,7 +337,7 @@ export function HomePage() {
       <section className="relative mx-auto max-w-6xl px-4 pb-16 sm:px-6 sm:pb-24 lg:px-8">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-12 -top-6 bottom-6 -z-10 rounded-full bg-[radial-gradient(ellipse,oklch(0.44_0.165_292/16%)_0%,oklch(0.75_0.125_78/18%)_50%,transparent_75%)] blur-3xl"
+          className="pointer-events-none absolute inset-x-12 -top-6 bottom-6 -z-10 rounded-full bg-[radial-gradient(ellipse,oklch(0.37_0.145_18/14%)_0%,oklch(0.16_0.006_18/8%)_50%,transparent_75%)] blur-3xl"
         />
         <div className="halo-card flex flex-col justify-between gap-6 rounded-3xl p-8 sm:flex-row sm:items-center sm:p-12">
           <div>

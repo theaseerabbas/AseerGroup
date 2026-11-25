@@ -153,7 +153,7 @@ export function ContactPage() {
       <section className="bg-halo-stage relative overflow-hidden border-b border-border py-14 sm:py-20">
         <div
           aria-hidden="true"
-          className="halo-breathe pointer-events-none absolute -right-16 top-0 size-80 rounded-full bg-[radial-gradient(circle,oklch(0.44_0.165_292/16%)_0%,transparent_70%)] blur-3xl"
+          className="halo-breathe pointer-events-none absolute -right-16 top-0 size-80 rounded-full bg-[radial-gradient(circle,oklch(0.37_0.145_18/14%)_0%,transparent_70%)] blur-3xl"
         />
         <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <p className="eyebrow text-plum">Commercial Desk</p>

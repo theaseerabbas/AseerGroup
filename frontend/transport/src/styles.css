@@ -30,25 +30,25 @@
 
 :root {
   --radius: 1.25rem;
-  --background: oklch(0.99 0.004 245);
-  --foreground: oklch(0.18 0.02 250);
-  --card: oklch(0.962 0.008 245);
-  --card-foreground: oklch(0.18 0.02 250);
-  --primary: oklch(0.18 0.02 250);
-  --primary-foreground: oklch(0.99 0.004 245);
-  --secondary: oklch(0.942 0.01 245);
-  --secondary-foreground: oklch(0.18 0.02 250);
-  --muted: oklch(0.948 0.008 245);
-  --muted-foreground: oklch(0.46 0.022 248);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.895 0.012 245);
-  --input: oklch(0.87 0.014 245);
-  --ring: oklch(0.43 0.145 252);
-  --cobalt: oklch(0.43 0.145 252);
-  --cobalt-soft: oklch(0.945 0.026 250);
-  --steel: oklch(0.58 0.11 225);
+  --background: oklch(0.992 0.002 22);
+  --foreground: oklch(0.16 0.006 22);
+  --card: oklch(0.966 0.004 22);
+  --card-foreground: oklch(0.16 0.006 22);
+  --primary: oklch(0.16 0.006 22);
+  --primary-foreground: oklch(0.992 0.002 22);
+  --secondary: oklch(0.946 0.006 22);
+  --secondary-foreground: oklch(0.16 0.006 22);
+  --muted: oklch(0.952 0.005 22);
+  --muted-foreground: oklch(0.46 0.01 22);
+  --destructive: oklch(0.48 0.17 22);
+  --border: oklch(0.9 0.007 22);
+  --input: oklch(0.875 0.008 22);
+  --ring: oklch(0.42 0.158 22);
+  --cobalt: oklch(0.42 0.158 22);
+  --cobalt-soft: oklch(0.952 0.022 22);
+  --steel: oklch(0.24 0.012 22);
   --ease-apple: cubic-bezier(0.22, 1, 0.36, 1);
-  --shadow-float: 0 2px 4px oklch(0.18 0.02 250 / 4%), 0 18px 44px -14px oklch(0.43 0.145 252 / 15%);
+  --shadow-float: 0 2px 4px oklch(0.16 0.006 22 / 4%), 0 18px 44px -14px oklch(0.42 0.158 22 / 15%);
 }
 
 @layer base {
@@ -70,16 +70,16 @@
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
     scrollbar-width: thin;
-    scrollbar-color: oklch(0.43 0.145 252 / 45%) transparent;
+    scrollbar-color: oklch(0.42 0.158 22 / 45%) transparent;
   }
   body {
     background-color: var(--color-background);
     background-image:
-      radial-gradient(ellipse 85% 45% at 50% -8%, oklch(0.58 0.11 225 / 12%), transparent 68%),
+      radial-gradient(ellipse 85% 45% at 50% -8%, oklch(0.42 0.158 22 / 9%), transparent 68%),
       repeating-linear-gradient(
         -45deg,
-        oklch(0.43 0.145 252 / 3.5%) 0px,
-        oklch(0.43 0.145 252 / 3.5%) 1px,
+        oklch(0.42 0.158 22 / 3.5%) 0px,
+        oklch(0.42 0.158 22 / 3.5%) 1px,
         transparent 1px,
         transparent 28px
       );
@@ -90,8 +90,8 @@
 }
 
 ::selection {
-  background: oklch(0.43 0.145 252 / 18%);
-  color: oklch(0.28 0.12 252);
+  background: oklch(0.42 0.158 22 / 18%);
+  color: oklch(0.28 0.12 22);
 }
 
 ::-webkit-scrollbar {
@@ -102,13 +102,13 @@
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: oklch(0.43 0.145 252 / 38%);
+  background: oklch(0.42 0.158 22 / 38%);
   border-radius: 9999px;
   border: 2px solid transparent;
   background-clip: content-box;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: oklch(0.43 0.145 252 / 70%);
+  background: oklch(0.42 0.158 22 / 70%);
   background-clip: content-box;
 }
 
@@ -137,11 +137,11 @@
 .bg-pattern-cobalt {
   background-color: var(--color-cobalt-soft);
   background-image:
-    radial-gradient(ellipse 75% 60% at 80% 0%, oklch(0.58 0.11 225 / 15%), transparent 65%),
+    radial-gradient(ellipse 75% 60% at 80% 0%, oklch(0.42 0.158 22 / 12%), transparent 65%),
     repeating-linear-gradient(
       135deg,
-      oklch(0.43 0.145 252 / 4.5%) 0px,
-      oklch(0.43 0.145 252 / 4.5%) 1px,
+      oklch(0.42 0.158 22 / 4.5%) 0px,
+      oklch(0.42 0.158 22 / 4.5%) 1px,
       transparent 1px,
       transparent 22px
     );
@@ -194,7 +194,7 @@
   transition: opacity 0.4s ease;
   background: radial-gradient(
     420px circle at var(--mx, 50%) var(--my, 50%),
-    oklch(0.43 0.145 252 / 10%),
+    oklch(0.42 0.158 22 / 10%),
     transparent 65%
   );
 }
@@ -203,7 +203,7 @@
 }
 .spotlight-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 22px 48px -16px oklch(0.43 0.145 252 / 18%);
+  box-shadow: 0 22px 48px -16px oklch(0.42 0.158 22 / 18%);
 }
 
 .shadow-float {
